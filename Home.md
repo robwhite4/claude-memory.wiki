@@ -9,26 +9,30 @@
 
   ## 🗺️ Wiki Navigation
 
-  ### For Users
-  - [[Installation and Setup]]
-  - [[Basic Usage Guide]]
-  - [[Multi-Machine Setup]]
-  - [[Team Collaboration]]
-  - [[Advanced Configuration]]
-  - [[Troubleshooting]]
+  ### Available Pages
+  - [[Development-Workflow]] - Complete contribution guide
+  - [[Architecture-Overview]] - Technical documentation
+  - [[Roadmap]] - Version planning (v1.9.0 and v2.0.0)
 
-  ### For Contributors
-  - [[Development Workflow]]
-  - [[Architecture Overview]]
-  - [[Testing Guidelines]]
-  - [[Release Process]]
-  - [[Contributing Guidelines]]
+  ### Coming Soon
+  
+  #### For Users
+  - Installation and Setup
+  - Basic Usage Guide
+  - Multi-Machine Setup
+  - Team Collaboration
+  - Advanced Configuration
+  - Troubleshooting
 
-  ### Project Information
-  - [[Roadmap]]
-  - [[Changelog]]
-  - [[Version History]]
-  - [[Design Decisions]]
+  #### For Contributors
+  - Testing Guidelines
+  - Release Process
+  - Contributing Guidelines
+
+  #### Project Information
+  - Changelog
+  - Version History
+  - Design Decisions
 
   ## 🚀 Quick Links
 
@@ -74,7 +78,7 @@
 
   ## 🤝 Contributing
 
-  We welcome contributions! Check out our [[Contributing Guidelines]] and [[Development Workflow]] to get started.
+  We welcome contributions! Check out our [[Development-Workflow]] to get started.
 
   ---
 
