@@ -6,7 +6,48 @@ For the complete detailed changelog, see the [CHANGELOG.md](https://github.com/r
 
 ## Recent Releases
 
-### [1.9.0] - 2024-06-09
+### [1.10.0] - 2025-06-14
+**Export, Import & Report Generation Release**
+
+#### Added
+- **Bulk Task Operations** (Issue #27):
+  - `task add-bulk`: Import multiple tasks from JSON files
+  - `task export`: Export tasks in JSON or GitHub issue format
+  - JSON schema validation for data integrity
+- **Enhanced Export Command** (Issue #30):
+  - Multiple formats: JSON, YAML, CSV, Markdown
+  - Type filtering with `--types` flag
+  - Date range filtering with `--from` and `--to`
+  - Metadata control and sanitization options
+- **Import Command** (Issue #30):
+  - Merge mode (default): Adds new items, skips duplicates
+  - Replace mode: Clears existing data before importing
+  - Comprehensive validation and auto-ID generation
+- **Report Generation** (Issue #30):
+  - Six report types: summary, tasks, patterns, decisions, progress, sprint
+  - Auto-save with timestamped filenames
+  - Date range filtering for focused reports
+- **Report Auto-Save** (Issue #43):
+  - `--save` flag saves to `.claude/reports/` with timestamps
+  - Custom directory support with `--save-dir`
+- **CLAUDE.md Token Optimization**:
+  - Increased truncation limit: 80 → 120 characters
+  - Added Recent Changes section (last 7 days)
+  - Updated command examples
+
+#### Technical Improvements
+- Shared JSON schemas for standardized data formats
+- Enhanced test coverage: 76+ comprehensive tests
+- Added `js-yaml` dependency for YAML support
+
+### [1.9.1] - 2025-06-14
+**Hotfix Release**
+
+#### Fixed
+- Fixed `--help` and `-h` flags not showing general help (Issue #41)
+- Enhanced global flags documentation
+
+### [1.9.0] - 2025-06-09
 **CLI Enhancement Release**
 
 #### Added

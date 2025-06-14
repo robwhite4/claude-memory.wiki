@@ -90,6 +90,61 @@ cmem search "authentication"
 # - Sessions
 ```
 
+## v1.10.0 Features: Data Management
+
+### 7. Bulk Task Operations
+```bash
+# Import multiple tasks from JSON file
+cmem task add-bulk tasks.json
+
+# Export tasks to JSON format
+cmem task export json > backup.json
+
+# Export tasks for GitHub issues (copy-paste ready)
+cmem task export github pending > github-issues.md
+```
+
+### 8. Enhanced Export & Import
+```bash
+# Export data in different formats
+cmem export backup.json                          # JSON (default)
+cmem export report.yaml --format yaml            # YAML format
+cmem export data.csv --format csv                # CSV for spreadsheets
+cmem export summary.md --format markdown         # Markdown documentation
+
+# Filter exports by type and date
+cmem export --types tasks,patterns               # Only tasks and patterns
+cmem export --from 2024-01-01 --to 2024-12-31   # Date range
+cmem export --types decisions --from 2024-06-01  # Recent decisions only
+
+# Import data (merge mode by default)
+cmem import backup.json                          # Add new items, skip duplicates
+cmem import data.yaml --mode replace             # Replace all existing data
+cmem import --types tasks backup.json           # Import only specific types
+cmem import data.json --dry-run                  # Preview without changes
+```
+
+### 9. Report Generation
+```bash
+# Generate different report types
+cmem report summary                               # Project overview
+cmem report tasks                                # Task breakdown
+cmem report patterns                             # Pattern analysis
+cmem report decisions                            # Decision log
+cmem report progress                             # Progress timeline
+cmem report sprint                               # 2-week activity summary
+
+# Output formats and file saving
+cmem report --format json                        # JSON format
+cmem report summary project-status.md            # Save to specific file
+cmem report --save                               # Auto-save with timestamp
+cmem report sprint --save --save-dir ./reports   # Custom directory
+
+# Date filtering for focused reports
+cmem report tasks --from 2024-01-01             # Tasks since date
+cmem report sprint --from 2024-06-01 --to 2024-06-14  # Specific range
+```
+
 ## Common Workflows
 
 ### Starting Your Day
