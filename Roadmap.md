@@ -85,7 +85,14 @@ This roadmap outlines the planned development for Claude Memory, organized by ve
 
 ## 📊 Version History & Completed Features
 
-### v1.9.0 (Latest)
+### v1.10.0 (Latest)
+- ✅ Bulk task operations (#27)
+- ✅ Enhanced export command with multiple formats (#30)
+- ✅ Import command with merge/replace modes (#30)
+- ✅ Report generation (6 types) (#30)
+- ✅ Report auto-save feature (#43)
+
+### v1.9.0
 - ✅ Global `--dry-run` flag (#22)
 - ✅ Global `--config` flag (#23)
 - ✅ Global `--force` flag (#24)

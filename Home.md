@@ -38,8 +38,8 @@ Claude Memory is a universal memory system that transforms AI conversations into
 
 ## 📊 Current Status
 
-- **Latest Version**: v1.9.0 (CLI Enhancements & Code Refactoring)
-- **Next Release**: v1.10.0 (Export/Import & Bulk Operations)
+- **Latest Version**: v1.10.0 (Export/Import & Bulk Operations)
+- **Next Release**: v1.11.0 (GitHub Integration)
 - **Major Version Planning**: v2.0.0
 
 ## 🎯 Key Features
@@ -50,20 +50,17 @@ Claude Memory is a universal memory system that transforms AI conversations into
 - **CLAUDE.md Generation**: Optimized context file for AI assistants
 - **Knowledge Base**: Categorized storage for project information
 
-### Recent Additions (v1.9.0)
-- **CLI Enhancement Flags**:
-  - --dry-run flag for safe testing
-  - --config for alternate configurations
-  - --force to skip confirmations
-  - --debug for troubleshooting
+### Recent Additions (v1.10.0)
+- **Bulk Task Operations**: Import/export tasks with JSON schema validation
+- **Enhanced Data Export**: 4 formats (JSON/YAML/CSV/Markdown) with filtering
+- **Import Command**: Merge/replace modes with comprehensive validation
+- **Report Generation**: 6 report types with auto-save and timestamps
+- **CLAUDE.md Optimization**: Improved truncation and Recent Changes section
+
+### Previous Release (v1.9.x)
+- **CLI Enhancement Flags**: --dry-run, --config, --force, --debug
 - **Code Refactoring**: Modularized architecture (37% reduction in main file)
 - **Improved Testing**: Enhanced test coverage for all new features
-
-### Previous Release (v1.8.x)
-- Standard CLI flags (--version, --quiet, --output, --no-color, --verbose)
-- Multi-machine development support
-- Team collaboration workflows
-- Enhanced documentation
 
 ## 💡 Why Claude Memory?
 
