@@ -38,8 +38,8 @@ Claude Memory is a universal memory system that transforms AI conversations into
 
 ## 📊 Current Status
 
-- **Latest Version**: v1.10.0 (Export/Import & Bulk Operations)
-- **Next Release**: v1.11.0 (GitHub Integration)
+- **Latest Version**: v1.11.1 (Summary Management & Bug Fixes)
+- **Next Release**: v1.12.0 (Planning Phase)
 - **Major Version Planning**: v2.0.0
 
 ## 🎯 Key Features
@@ -49,6 +49,11 @@ Claude Memory is a universal memory system that transforms AI conversations into
 - **Multi-File Context System**: Full information preserved without token limits
 - **CLAUDE.md Generation**: Optimized context file for AI assistants
 - **Knowledge Base**: Categorized storage for project information
+
+### Latest Release (v1.11.x)
+- **Summary Management**: Create, list, and view project summaries in `.claude/summaries/`
+- **Bug Fixes**: Knowledge counts update immediately, handoff saves to HANDOFF.md
+- **Documentation Updates**: Improved README accuracy and reduced repetition
 
 ### Recent Additions (v1.10.0)
 - **Bulk Task Operations**: Import/export tasks with JSON schema validation

@@ -126,23 +126,38 @@ cmem import data.json --dry-run                  # Preview without changes
 
 ### 9. Report Generation
 ```bash
-# Generate different report types
+# Generate different report types (two syntax options)
 cmem report summary                               # Project overview
+cmem report --type summary                       # Alternative syntax with --type flag
 cmem report tasks                                # Task breakdown
+cmem report --type tasks                         # Alternative syntax
 cmem report patterns                             # Pattern analysis
 cmem report decisions                            # Decision log
 cmem report progress                             # Progress timeline
 cmem report sprint                               # 2-week activity summary
 
 # Output formats and file saving
-cmem report --format json                        # JSON format
+cmem report --type summary --format json         # JSON format with flag syntax
 cmem report summary project-status.md            # Save to specific file
 cmem report --save                               # Auto-save with timestamp
 cmem report sprint --save --save-dir ./reports   # Custom directory
 
 # Date filtering for focused reports
 cmem report tasks --from 2024-01-01             # Tasks since date
-cmem report sprint --from 2024-06-01 --to 2024-06-14  # Specific range
+cmem report --type sprint --from 2024-06-01 --to 2024-06-14  # Specific range with flag syntax
+```
+
+### 10. Summary Management (v1.11.0)
+```bash
+# Create a summary with contextual template
+cmem summary generate "Sprint Retrospective"        # Includes current session context
+cmem summary generate "Feature Complete" --session 2024-01-15-morning  # Link to specific session
+
+# List all summaries
+cmem summary list                                    # Shows all summaries with dates
+
+# View a specific summary
+cmem summary view 2024-01-15-sprint-retrospective   # Display summary content
 ```
 
 ## Common Workflows
@@ -253,5 +268,7 @@ cmem task complete <id>      # Complete task
 cmem decision "..." "..." "..."  # Track decision
 cmem pattern add "..." "..." # Add pattern
 cmem search "..."            # Search everything
-cmem handoff                 # Generate summary
+cmem handoff                 # Generate handoff
+cmem summary generate "..."  # Create summary
+cmem summary list            # List summaries
 ```

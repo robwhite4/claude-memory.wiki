@@ -6,6 +6,42 @@ For the complete detailed changelog, see the [CHANGELOG.md](https://github.com/r
 
 ## Recent Releases
 
+### [1.11.1] - 2025-07-08
+**Documentation Update Release**
+
+#### Changed
+- Updated README.md for accuracy and clarity
+  - Added "Latest Release" section highlighting v1.11.0 features
+  - Updated test count badges (40 tests, 85%+ coverage)
+  - Consolidated export/import examples for better readability
+  - Reduced repetitive documentation
+  - Improved conciseness while maintaining completeness
+
+#### Documentation
+- Fixed outdated test statistics in README badges
+- Streamlined command examples to reduce redundancy
+- Added prominent v1.11.0 feature highlights at the top of README
+
+### [1.11.0] - 2025-07-05
+**Summary Management & Critical Bug Fixes Release**
+
+#### Added
+- **Summary Management Commands** (Issue #73):
+  - `summary generate <title>`: Create contextual project summaries
+  - `summary list`: List all available summaries
+  - `summary view <filename>`: View specific summary content
+  - Summaries include context from current session (tasks, decisions, patterns)
+  - Support for linking summaries to specific sessions
+
+#### Fixed
+- **Handoff Command Bug** (Issue #54):
+  - Handoff now saves to `HANDOFF.md` by default to prevent data loss
+  - Added `--stdout` flag to output to console when needed
+  - Updated help text and documentation to reflect new behavior
+- **Knowledge Count Bug** (Issue #53):
+  - Knowledge counts in CLAUDE.md now update immediately
+  - Fixed stale count display after add/remove operations
+
 ### [1.10.0] - 2025-06-14
 **Export, Import & Report Generation Release**
 

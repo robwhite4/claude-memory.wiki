@@ -129,19 +129,50 @@ Major improvements to command-line interface:
   - Better maintainability
   - Enhanced testing
 
+### v1.10.0 - Export/Import & Bulk Operations (June 2025)
+**Data Portability Revolution**
+
+- **Enhanced Export Command**: Multiple formats (JSON, YAML, CSV, Markdown)
+- **Import Command**: Merge/replace modes with validation
+- **Bulk Task Operations**: Import/export tasks en masse
+- **Report Generation**: 6 report types with auto-save
+- **Type Filtering**: Export specific data types
+- **Date Range Filtering**: Export data from specific periods
+- **JSON Schema Standardization**: Consistent data structures
+
+### v1.11.0 - Summary Management (July 2025)
+**Project Documentation**
+
+- **Summary Commands**: generate, list, view for `.claude/summaries/`
+- **Contextual Templates**: Summaries include session context
+- **Bug Fixes**: Knowledge counts update immediately (Issue #53)
+- **Handoff Fix**: Now saves to HANDOFF.md instead of overwriting CLAUDE.md (Issue #54)
+- **Session Linking**: Connect summaries to specific sessions
+
+### v1.11.1 - Documentation Update (July 2025)
+**Polish and Accuracy**
+
+- **README Updates**: Accurate test counts and coverage
+- **Consolidated Examples**: Reduced repetition by 75%
+- **Latest Release Section**: Prominent feature highlights
+- **No Code Changes**: Documentation-only release
+
 ## Version Comparison
 
 ### Feature Evolution
 
-| Feature | v1.0 | v1.5 | v1.8 | v1.9 |
-|---------|------|------|------|------|
-| Sessions | Manual | Manual | Auto | Auto |
-| Backups | Manual | Manual | Auto | Auto |
-| Patterns | Basic | Advanced | Advanced | Advanced |
-| Knowledge | ❌ | ✅ | ✅ | ✅ |
-| Multi-file | ❌ | ❌ | ✅ | ✅ |
-| Token Opt | ❌ | Basic | Advanced | Advanced |
-| CLI Flags | ❌ | ❌ | ❌ | ✅ |
+| Feature | v1.0 | v1.5 | v1.8 | v1.9 | v1.10 | v1.11 |
+|---------|------|------|------|------|-------|-------|
+| Sessions | Manual | Manual | Auto | Auto | Auto | Auto |
+| Backups | Manual | Manual | Auto | Auto | Auto | Auto |
+| Patterns | Basic | Advanced | Advanced | Advanced | Advanced | Advanced |
+| Knowledge | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Multi-file | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Token Opt | ❌ | Basic | Advanced | Advanced | Advanced | Advanced |
+| CLI Flags | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| Export/Import | Basic | Basic | Basic | Basic | Advanced | Advanced |
+| Reports | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Summaries | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 
 ### Performance Improvements
 
@@ -195,18 +226,19 @@ npm update -g claude-memory
 
 ## Version Support
 
-- **Latest (v1.9.x)**: Full support, recommended
-- **v1.8.x**: Security fixes only
-- **v1.7.x**: Critical fixes only
-- **< v1.7**: End of life
+- **Latest (v1.11.x)**: Full support, recommended
+- **v1.10.x**: Security fixes only
+- **v1.9.x**: Security fixes only
+- **v1.8.x**: Critical fixes only
+- **< v1.8**: End of life
 
 ## Future Versions
 
-### v1.10.0 (Planned)
-- Enhanced decision tracking
-- Version control integration
-- Team collaboration features
-- Performance optimizations
+### v1.12.0 (Planning Phase)
+- Under consideration based on user feedback
+- Potential git integration features
+- Token optimization improvements
+- Enhanced knowledge management
 
 ### v2.0.0 (Concept)
 - Plugin system

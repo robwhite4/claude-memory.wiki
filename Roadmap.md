@@ -2,38 +2,36 @@
 
 This roadmap outlines the planned development for Claude Memory, organized by version milestones.
 
-## ✅ Recently Released: v1.10.0
-**Released**: June 14, 2025  
-**Theme**: Export/Import & Bulk Operations
+## ✅ Recently Released: v1.11.1
+**Released**: July 8, 2025  
+**Theme**: Summary Management & Documentation
 
-### Completed Features
-- ✅ [#27](https://github.com/robwhite4/claude-memory/issues/27) - Bulk task operations
-- ✅ [#30](https://github.com/robwhite4/claude-memory/issues/30) - Export and reporting capabilities  
-- ✅ [#43](https://github.com/robwhite4/claude-memory/issues/43) - Report auto-save feature
-- ✅ Enhanced export command with multiple formats (JSON, YAML, CSV, Markdown)
-- ✅ Import command with merge/replace modes
-- ✅ Report generation (6 types with auto-save)
-- ✅ JSON schema standardization
+### v1.11.1 - Documentation Update
+- ✅ Updated README for accuracy and clarity
+- ✅ Fixed test badges and statistics
+- ✅ Consolidated repetitive examples
 
-### Achievements
-- ✅ Bulk workflow automation enabled
-- ✅ Full data portability implemented
-- ✅ Strong foundation for v1.11.0+ features
+### v1.11.0 - Summary Management Features
+- ✅ [#73](https://github.com/robwhite4/claude-memory/issues/73) - Summary management commands
+- ✅ [#54](https://github.com/robwhite4/claude-memory/issues/54) - Fixed handoff command (saves to HANDOFF.md)
+- ✅ [#53](https://github.com/robwhite4/claude-memory/issues/53) - Fixed knowledge count updates
+- ✅ Added `summary generate`, `summary list`, `summary view` commands
+- ✅ Contextual summary templates with session integration
 
-## 🎯 Current Focus: v1.11.0
+## 🎯 Current Focus: v1.12.0
 **Target Date**: Q3 2025  
-**Theme**: GitHub Integration
+**Theme**: Planning Phase
 
-### Planned Features
-- [ ] [#28](https://github.com/robwhite4/claude-memory/issues/28) - GitHub integration for task sync (HIGH priority)
-- [ ] [#29](https://github.com/robwhite4/claude-memory/issues/29) - Enhanced knowledge management (edit/search)
-- [ ] Direct task ↔ GitHub issue synchronization
-- [ ] Webhook support for bidirectional sync
+### Under Consideration
+- [ ] [#55](https://github.com/robwhite4/claude-memory/issues/55) - Git integration features
+- [ ] [#56](https://github.com/robwhite4/claude-memory/issues/56) - Token optimization improvements
+- [ ] [#28](https://github.com/robwhite4/claude-memory/issues/28) - GitHub integration for task sync
+- [ ] [#29](https://github.com/robwhite4/claude-memory/issues/29) - Enhanced knowledge management
 
 ### Goals
-- Seamless GitHub workflow integration
-- Eliminate manual task/issue duplication
-- Real-world development workflow optimization
+- Address remaining user feedback
+- Improve performance and efficiency
+- Plan next major features based on community input
 
 ## 🚀 Future: v2.0.0
 **Target**: Q3 2025  
@@ -85,7 +83,12 @@ This roadmap outlines the planned development for Claude Memory, organized by ve
 
 ## 📊 Version History & Completed Features
 
-### v1.10.0 (Latest)
+### v1.11.x Series (Latest)
+- ✅ v1.11.1 - Documentation improvements (README updates)
+- ✅ v1.11.0 - Summary management commands (#73)
+- ✅ v1.11.0 - Critical bug fixes (#53, #54)
+
+### v1.10.0
 - ✅ Bulk task operations (#27)
 - ✅ Enhanced export command with multiple formats (#30)
 - ✅ Import command with merge/replace modes (#30)
